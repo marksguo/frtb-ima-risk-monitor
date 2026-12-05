@@ -5,6 +5,7 @@ Auto-generated each trading day by the FRTB IMA Risk Monitor pipeline.
 
 | Date | 97.5% ES | Regime | Notable |
 |------|----------|--------|---------|
+| 2026-12-04 | 1.83% | stressed | Weekly ES backtest breached (Acerbi-Szekely) |
 | 2026-12-03 | 1.83% | stressed | - |
 | 2026-12-02 | 1.83% | stressed | - |
 | 2026-12-01 | 1.83% | stressed | - |
@@ -34,4 +35,3 @@ Auto-generated each trading day by the FRTB IMA Risk Monitor pipeline.
 | 2026-10-27 | 1.74% | elevated | - |
 | 2026-10-26 | 1.74% | normal | - |
 | 2026-10-23 | 1.74% | elevated | - |
-| 2026-10-22 | 1.74% | elevated | - |
