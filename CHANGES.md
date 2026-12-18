@@ -4,7 +4,7 @@ Auto-generated each trading day by the FRTB IMA Risk Monitor pipeline.
 Period-over-period change in the headline risk metrics. All values are
 loss magnitudes (higher = more potential loss), so a ▲ means risk rose.
 
-**As of 2026-12-17**
+**As of 2026-12-18**
 
 | Metric | Latest | 1d | 1w | 1m |
 |--------|--------|----|----|----|
@@ -13,4 +13,4 @@ loss magnitudes (higher = more potential loss), so a ▲ means risk rose.
 | Stressed ES | 2.61% | → flat | → flat | ▲ +1.3% |
 | Liq-adj ES | 3.85% | → flat | → flat | ▲ +4.3% |
 
-Regime: **stressed** (unchanged for 30 trading days)
+Regime: **stressed** (unchanged for 31 trading days)
