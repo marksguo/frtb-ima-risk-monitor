@@ -2,6 +2,7 @@
 
 Auto-generated ready-to-post packages. Review the `.md`, then post with the matching feed image, or use the cover image when posting as a LinkedIn Article.
 
+- **2026-12-23** - [caption](2026-12-23.md) + [feed image](2026-12-23.png) + [article cover](2026-12-23_cover.png)
 - **2026-12-18** - [caption](2026-12-18.md) + [feed image](2026-12-18.png) + [article cover](2026-12-18_cover.png)
 - **2026-12-04** - [caption](2026-12-04.md) + [feed image](2026-12-04.png) + [article cover](2026-12-04_cover.png)
 - **2026-11-27** - [caption](2026-11-27.md) + [feed image](2026-11-27.png) + [article cover](2026-11-27_cover.png)
