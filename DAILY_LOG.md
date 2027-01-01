@@ -5,6 +5,7 @@ Auto-generated each trading day by the FRTB IMA Risk Monitor pipeline.
 
 | Date | 97.5% ES | Regime | Notable |
 |------|----------|--------|---------|
+| 2026-12-31 | 1.83% | elevated | - |
 | 2026-12-30 | 1.83% | elevated | - |
 | 2026-12-29 | 1.83% | elevated | - |
 | 2026-12-28 | 1.83% | elevated | - |
@@ -34,4 +35,3 @@ Auto-generated each trading day by the FRTB IMA Risk Monitor pipeline.
 | 2026-11-20 | 1.83% | stressed | - |
 | 2026-11-19 | 1.77% | stressed | - |
 | 2026-11-18 | 1.77% | stressed | - |
-| 2026-11-17 | 1.77% | stressed | - |
